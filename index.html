@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+   <!-- 阮头部区域开始 -->
+        <div style="display: flex; align-items: center; padding: 15px 30px;background-color: #ffffff; border-bottom: 1px solid #c7c7c7;">
+            <div style="display: flex; align-items: center;">
+                <!-- 中国烟草LOGO SVG -->
+             <svg 
+        xmlns="http://www.w3.org/2000/svg" 
+        viewBox="0 0 225 64" 
+        fill="none" 
+        style="width: 200px; height: auto; margin-right: 26px;"
+        ><path fill="#1A1311" d="M75.51 57.152a9.15 9.15 0 0 1-5.376 2.277 4.987 4.987 0 0 1-3.757-1.53A5.04 5.04 0 0 1 65 54.335a5.765 5.765 0 0 1 3.142-5.18 6.957 6.957 0 0 1 3.611-.892c1.181-.008 2.355.167 3.482.52v2.522h-.666a2.445 2.445 0 0 0-1.222-1.9 4.547 4.547 0 0 0-2.421-.617 4.047 4.047 0 0 0-3.245 1.404 4.753 4.753 0 0 0-1.08 3.171 4.926 4.926 0 0 0 1.218 3.372 4.375 4.375 0 0 0 3.464 1.471 7.246 7.246 0 0 0 4.234-1.577l-.008.522ZM89.466 59.181H84.92v-.397a1.7 1.7 0 0 0 1.12-.3c.23-.291.337-.662.296-1.03V53.61h-5.67v3.843c0 .86.471 1.307 1.411 1.331v.397h-4.55v-.397c.398.039.796-.067 1.121-.3.229-.292.334-.662.294-1.03v-7.228a1.408 1.408 0 0 0-.294-1.027 1.761 1.761 0 0 0-1.12-.293v-.397h4.546v.397a1.761 1.761 0 0 0-1.121.293c-.223.293-.326.66-.287 1.027v2.87h5.67v-2.87a1.442 1.442 0 0 0-.287-1.027 1.761 1.761 0 0 0-1.121-.293v-.397h4.538v.397a1.742 1.742 0 0 0-1.12.293c-.23.29-.335.66-.294 1.027v7.234c-.043.37.063.744.293 1.03a1.68 1.68 0 0 0 1.121.293v.391ZM96.228 59.181h-4.546v-.397c.397.04.796-.067 1.12-.3a1.42 1.42 0 0 0 .287-1.03v-7.228a1.406 1.406 0 0 0-.286-1.027 1.744 1.744 0 0 0-1.121-.293v-.397h4.546v.397a1.72 1.72 0 0 0-1.12.293c-.23.29-.335.66-.294 1.027v7.234c0 .86.47 1.302 1.413 1.33l.001.391ZM110.51 48.907c-1.121.097-1.703 1.77-1.703 5.022v5.645h-.427l-8.027-9.735v3.105a22.408 22.408 0 0 0 .16 3.245c.245 1.642.762 2.509 1.552 2.6v.393h-4.036v-.397c1.131-.158 1.697-2.076 1.7-5.755v-2.882a1.229 1.229 0 0 0-.311-.961 1.762 1.762 0 0 0-1.088-.282v-.397h3.043l6.762 8.155v-2.471c0-3.416-.559-5.175-1.691-5.285v-.398h4.066v.398ZM123.053 59.187h-3.335v-.398h.208c.111 0 .161-.096.161-.273a.555.555 0 0 0-.036-.19l-1.121-2.901h-4.064a7.373 7.373 0 0 0-.641 2.402.872.872 0 0 0 .311.695c.22.184.501.278.788.263h.496v.402h-4.164v-.398c.699-.036 1.333-.695 1.896-1.997l3.82-8.725h.543l3.299 8.536c.164.47.378.921.641 1.344a1.57 1.57 0 0 0 1.202.842l-.004.398Zm-4.325-4.276-1.692-4.443-1.949 4.443h3.641ZM139.493 51.305h-.653c-.025-1.602-.968-2.403-2.829-2.403h-.507v8.554c0 .86.48 1.307 1.417 1.33v.396h-4.55v-.397c.398.04.796-.066 1.121-.298.23-.291.336-.662.295-1.031v-8.552h-.641c-1.723 0-2.611.8-2.663 2.402h-.647V48.13h.404c.086.251.206.38.368.38h8.131c.214 0 .31-.129.31-.38h.444v3.176ZM153.699 53.339a5.452 5.452 0 0 1-1.045 3.153 6.445 6.445 0 0 1-2.686 2.242 7.352 7.352 0 0 1-3.134.69 5.795 5.795 0 0 1-4.004-1.454 4.645 4.645 0 0 1-1.613-3.585 5.655 5.655 0 0 1 2.009-4.283 6.76 6.76 0 0 1 4.711-1.838 5.793 5.793 0 0 1 4.864 2.272 4.49 4.49 0 0 1 .902 2.803m-1.575 1.475a6.16 6.16 0 0 0-.709-2.893 5.012 5.012 0 0 0-2.162-2.192 5.382 5.382 0 0 0-2.487-.69 3.771 3.771 0 0 0-3.724 2.393 3.758 3.758 0 0 0-.253 1.545 5.799 5.799 0 0 0 1.429 3.9 5.035 5.035 0 0 0 3.983 1.81 3.804 3.804 0 0 0 3.922-3.873M165.009 55.424a3.298 3.298 0 0 1-1.518 2.712 5.413 5.413 0 0 1-3.24 1.05h-4.362v-.397c.397.042.797-.064 1.121-.298.23-.291.336-.662.294-1.031v-7.234a1.396 1.396 0 0 0-.294-1.027 1.724 1.724 0 0 0-1.121-.293v-.397h5.626a4.739 4.739 0 0 1 2.046.335 1.576 1.576 0 0 1 .905 1.552c0 1.143-.881 2.186-2.633 3.111a5.996 5.996 0 0 1 2.174.32 1.6 1.6 0 0 1 1.004 1.602m-2.213-3.907a2.868 2.868 0 0 0-.563-1.773 2.08 2.08 0 0 0-1.747-.843 2.49 2.49 0 0 0-1.467.396v3.893h1.813c1.308 0 1.962-.558 1.962-1.673m.428 4.935a2.663 2.663 0 0 0-.891-2.096 3.445 3.445 0 0 0-2.365-.788h-.948v4.4a3.41 3.41 0 0 0 1.997.683 2.077 2.077 0 0 0 2.072-1.337c.105-.275.15-.57.133-.863M178.103 59.187h-3.336v-.398h.207c.11 0 .16-.096.16-.273a.556.556 0 0 0-.039-.19l-1.111-2.901h-4.068a7.318 7.318 0 0 0-.64 2.402.841.841 0 0 0 .32.695c.219.184.5.278.786.263h.497v.402h-4.164v-.398c.696-.036 1.332-.695 1.893-1.997l3.792-8.725h.549l3.293 8.536c.168.469.383.919.641 1.344a1.579 1.579 0 0 0 1.21.842l.01.398Zm-4.324-4.276-1.699-4.443-1.949 4.443h3.648ZM190.289 57.152a9.147 9.147 0 0 1-5.377 2.277 4.965 4.965 0 0 1-5.125-5.093 5.766 5.766 0 0 1 3.137-5.18 6.976 6.976 0 0 1 3.613-.892 11.317 11.317 0 0 1 3.477.52v2.522h-.66a2.44 2.44 0 0 0-1.228-1.9 4.512 4.512 0 0 0-2.42-.617 4.038 4.038 0 0 0-3.243 1.404 4.743 4.743 0 0 0-1.089 3.171 4.897 4.897 0 0 0 1.217 3.371 4.373 4.373 0 0 0 3.463 1.472 7.234 7.234 0 0 0 4.234-1.577l.001.522ZM202.954 57.152a9.154 9.154 0 0 1-5.376 2.277 4.98 4.98 0 0 1-3.758-1.53 5.045 5.045 0 0 1-1.374-3.563 5.764 5.764 0 0 1 3.139-5.18 6.956 6.956 0 0 1 3.613-.892 11.336 11.336 0 0 1 3.475.52v2.523h-.655a2.44 2.44 0 0 0-1.229-1.901 4.524 4.524 0 0 0-2.419-.617 4.035 4.035 0 0 0-3.241 1.404 4.747 4.747 0 0 0-1.083 3.178 4.91 4.91 0 0 0 1.211 3.37 4.378 4.378 0 0 0 3.469 1.473 7.239 7.239 0 0 0 4.234-1.578l-.006.516ZM217.586 53.34a5.392 5.392 0 0 1-1.046 3.153 6.402 6.402 0 0 1-2.68 2.242 7.371 7.371 0 0 1-3.133.69 5.79 5.79 0 0 1-4.004-1.454 4.622 4.622 0 0 1-1.619-3.592 5.678 5.678 0 0 1 2.004-4.282 6.764 6.764 0 0 1 4.71-1.839 5.786 5.786 0 0 1 4.865 2.273c.609.805.927 1.793.902 2.802m-1.57 1.475c.006-1.007-.236-2-.705-2.892a5.02 5.02 0 0 0-2.173-2.193 5.372 5.372 0 0 0-2.477-.682 3.784 3.784 0 0 0-3.983 3.938 5.776 5.776 0 0 0 1.441 3.9 5.035 5.035 0 0 0 3.983 1.81 3.808 3.808 0 0 0 3.922-3.873M66.934 31.267V12.352h13.178V6.335h5.706v6.017h13.173v18.774h-5.706v-1.814h-7.467v10.782h-5.706V29.312h-7.47v1.955h-5.708Zm5.709-6.995h7.466v-6.875h-7.466v6.875Zm20.642-6.875h-7.467v6.875h7.467v-6.875ZM105.984 39.956V7.593h32.781v32.363H133.2v-1.674h-21.803v1.672l-5.413.002Zm5.413-5.742H133.2V12.08h-21.803v22.136Zm1.171-16.25V13.76h19.319v4.202h-7.46v2.243h6.874v4.202h-2.486a71.765 71.765 0 0 0 2.781 2.525l-1.602 1.258h2.192v4.35h-19.757v-4.352h6.886v-3.781h-6.012v-4.202h5.999v-2.242l-6.734.001Zm15.075 10.224a27.372 27.372 0 0 1-1.313-1.4l-.881-.842 1.762-1.54h-2.784v3.782h3.216ZM145.616 23.422c-.193-1.495-.727-4.156-1.601-7.984-.151-.65-.297-1.302-.439-1.955l3.363-.71c.197.936.441 2.243.732 3.929l.873 4.625V19.92c.096-2.055.145-4.111.147-6.169V6.61h4.822v7.568c.197-.282.539-.697 1.027-1.264.391-.563.684-.978.881-1.258l1.171 1.258V7.727h21.658v32.228h-4.832v-1.54h-11.993v1.54h-4.833v-6.44l-1.9 2.385-3.076-3.922a36.46 36.46 0 0 1-4.393 8.12 60.319 60.319 0 0 0-3.508-3.636 22.414 22.414 0 0 0 4.686-13.592l-2.785.553Zm7.174 3.509c.48.469 1.173 1.166 2.046 2.093.783.759 1.368 1.313 1.762 1.686V16.844a11.75 11.75 0 0 1-1.613 1.533 40.161 40.161 0 0 1-1.601 1.687 66.898 66.898 0 0 1-.588 6.867m9.366-5.892v-4.062h3.073c.096-1.302.146-2.615.146-3.923h4.386v3.923h2.932v4.062h-3.074a5.564 5.564 0 0 1-.292 1.827c.783.934 1.802 2.242 3.073 3.92.481.558.823.98 1.02 1.26v-15.97h-11.993v16.948a12.74 12.74 0 0 0 3.658-7.983l-2.929-.002Zm9.072 11.766c-1.167-1.68-2.338-3.355-3.506-5.04a25.689 25.689 0 0 1-3.811 5.605l-2.481-2.663v3.642h11.994V30.43l-2.196 2.375ZM183.341 12.914V8.712h9.079V6.47h5.125v2.242h7.018V6.47h5.125v2.242h8.925v4.202h-8.921v1.68h-5.124v-1.68h-7.018v1.68h-5.125v-1.68h-9.084Zm3.373 17.234v-14.85h28.544v14.853h-11.417v1.821h14.772v3.922h-14.776v4.057h-5.563v-4.052H183.34v-3.927h14.934v-1.823l-11.56-.001Zm5.413-9.11h17.713V19.08h-17.713v1.959Zm0 5.19h17.713v-1.964h-17.713v1.963Z"/><path fill="#017359" d="M30.15 18.42c-3.479 4.549-3.826 9.475-1.661 14.688.64 1.54 1.477 2.971 2.452 4.322 2.714 3.738 3.959 7.89 3.466 12.537-.008.075.044.156.117.395 4.79-4.393 6.21-9.997 6.232-16.157.335 0 .426.262.57.429 3.484 4.122 6.965 8.245 10.444 12.37.325.381.28.623.025 1-4.324 6.397-10.253 10.328-17.792 11.595-7.82 1.313-14.9-.607-21.096-5.61-5.239-4.233-8.412-9.79-9.505-16.471-1.302-7.955.564-15.163 5.522-21.472 4.176-5.313 9.656-8.53 16.247-9.64 7.848-1.322 14.935.598 21.195 5.582 2.245 1.787 3.999 3.927 4.413 6.91.662 4.76-2.048 10.316-7.694 11.236-5.988.976-10.275-2.276-11.186-8.378-.408-2.734.03-5.181 2.07-7.172.146-.143.373-.294.213-.522-.119-.17-.329-.033-.5.003-6.638 1.405-13.275 6.147-14.807 15.205-1.416 8.376 2.104 14.423 8.347 19.327.617.486 1.238.948 1.613 1.675.498.961.502 1.908-.033 2.852-.118.21-.276.403-.357.625-.117.317-.2.707.088.936.297.238.693.182 1.013-.035.4-.27.693-.656.986-1.043 1.426-1.876 1.56-4.043 1.493-6.294-.106-3.584-1.449-6.716-3.37-9.619-1.807-2.729-2.957-5.677-3.11-8.959-.17-3.636 1.112-6.755 3.558-9.399.326-.352.616-.737.923-1.108l.125.191Z"/></svg>
+                <!-- 平台名称 -->
+                <div style="font-size: 28px; color: #333;margin-left: 2px; font-weight:bold;">山东中烟生产制造智能管理一体化平台</div>
+            </div>
+        </div>
+        <!-- 导航栏区域 -->
+        <div style="padding: 5px 15px; border-bottom: 2px solid #1890ff;background-color: #ffffff;">
+            <div style="display: flex; align-items: center;">
+                <!-- 开始页按钮（带首页图标） -->
+                <div style="display: flex; align-items: center; padding: 8px 15px; background-color: #f0f0f0; border-radius: 4px; margin-right: 10px; cursor: pointer;">
+                    <!-- 首页图标 -->
+                    <svg width="12" height="12" viewBox="0 0 12 12" style="margin-right: 20px;">
+                        <path d="M8.707 1.5a1 1 0 00-1.414 0L.646 8.146a.5.5 0 00.708.708L2 8.207V13.5A1.5 1.5 0 003.5 15h9a1.5 1.5 0 001.5-1.5V8.207l.646.647a.5.5 0 00.708-.708L13 5.793V2.5a.5.5 0 00-.5-.5h-1a.5.5 0 00-.5.5v1.293L8.707 1.5z" fill="#666"/>
+                    </svg>
+                    <span style="color: #666; font-size: 14px;">开始页</span>
+                </div>
+                <!-- 当前标签页按钮（浅蓝色底，深蓝色1px圆角外边框，右上角带X） -->
+                <div style="display: flex; align-items: center; padding: 8px 15px; background-color: #e6f7ff; border: 1px solid #1890ff; border-radius: 5px; cursor: pointer; position: relative;">
+                    <span style="color: #1890ff; font-size: 14px; font-weight: bold;">维修知识管理</span>
+                    <!-- 右上角X图标 -->
+                    <svg width="12" height="12" viewBox="0 0 16 16" style="position: absolute; top: 2px; right: 2px; cursor: pointer;">
+                        <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z" fill="#1890ff"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+      <!-- 阮头部区域结束 -->
+
+
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>维修知识管理模块</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<script>tailwind.config={theme:{extend:{colors:{primary:'#3b82f6',secondary:'#10b981'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+<style>
+:where([class^="ri-"])::before { content: "\f3c2"; }
+</style>
+</head>
+<body class="bg-gray-100 min-h-screen">
+<div class="p-6 w-full"> <!-- w-full 确保宽度占满父容器，但此处父容器是 body，所以会到边缘 --><!-- 数据统计卡片区域 -->
+<div class="grid grid-cols-5 gap-4 mb-8">
+<div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-lg p-5 relative group transition-all duration-300 hover:scale-[1.02] hover:shadow-lg border border-blue-200/50 backdrop-blur-sm" style="opacity: 1; transform: translateY(0px); transition: 0.5s;">
+<div class="absolute inset-0 bg-blue-500/5 rounded-lg"></div>
+<div class="relative flex items-center justify-between">
+<div>
+<div class="text-gray-600 text-sm mb-2 group-hover:text-blue-600 transition-colors">知识总量</div>
+<div class="text-2xl font-bold text-gray-800 mb-1 group-hover:text-blue-700 transition-colors">1,568</div>
+<div class="inline-flex items-center space-x-1 bg-green-100 rounded-full px-2 py-0.5">
+<i class="ri-arrow-up-line text-green-600 text-xs"></i>
+<span class="text-green-600 text-xs">12.5%</span>
+</div>
+</div>
+<div class="w-10 h-10 flex items-center justify-center rounded-full bg-blue-500/10 group-hover:bg-blue-500/20 transition-colors">
+<i class="ri-file-list-3-line text-blue-600 text-xl"></i>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-200 to-blue-400 rounded-b-lg opacity-50 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="bg-gradient-to-br from-green-50 to-green-100 rounded-lg p-5 relative group transition-all duration-300 hover:scale-[1.02] hover:shadow-lg border border-green-200/50 backdrop-blur-sm" style="opacity: 1; transform: translateY(0px); transition: 0.5s;">
+<div class="absolute inset-0 bg-green-500/5 rounded-lg"></div>
+<div class="relative flex items-center justify-between">
+<div>
+<div class="text-gray-600 text-sm mb-2 group-hover:text-green-600 transition-colors">今日新增</div>
+<div class="text-2xl font-bold text-gray-800 mb-1 group-hover:text-green-700 transition-colors">24</div>
+<div class="inline-flex items-center space-x-1 bg-green-100 rounded-full px-2 py-0.5">
+<i class="ri-arrow-up-line text-green-600 text-xs"></i>
+<span class="text-green-600 text-xs">8.3%</span>
+</div>
+</div>
+<div class="w-10 h-10 flex items-center justify-center rounded-full bg-green-500/10 group-hover:bg-green-500/20 transition-colors">
+<i class="ri-add-circle-line text-green-600 text-xl"></i>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-green-200 to-green-400 rounded-b-lg opacity-50 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="bg-gradient-to-br from-yellow-50 to-yellow-100 rounded-lg p-5 relative group transition-all duration-300 hover:scale-[1.02] hover:shadow-lg border border-yellow-200/50 backdrop-blur-sm" style="opacity: 1; transform: translateY(0px); transition: 0.5s;">
+<div class="absolute inset-0 bg-yellow-500/5 rounded-lg"></div>
+<div class="relative flex items-center justify-between">
+<div>
+<div class="text-gray-600 text-sm mb-2 group-hover:text-yellow-600 transition-colors">待审核</div>
+<div class="text-2xl font-bold text-gray-800 mb-1 group-hover:text-yellow-700 transition-colors">36</div>
+<div class="inline-flex items-center space-x-1 bg-green-100 rounded-full px-2 py-0.5">
+<i class="ri-arrow-up-line text-green-600 text-xs"></i>
+<span class="text-green-600 text-xs">15.8%</span>
+</div>
+</div>
+<div class="w-10 h-10 flex items-center justify-center rounded-full bg-yellow-500/10 group-hover:bg-yellow-500/20 transition-colors">
+<i class="ri-time-line text-yellow-600 text-xl"></i>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-yellow-200 to-yellow-400 rounded-b-lg opacity-50 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="bg-gradient-to-br from-pink-50 to-pink-100 rounded-lg p-5 relative group transition-all duration-300 hover:scale-[1.02] hover:shadow-lg border border-pink-200/50 backdrop-blur-sm" style="opacity: 1; transform: translateY(0px); transition: 0.5s;">
+<div class="absolute inset-0 bg-pink-500/5 rounded-lg"></div>
+<div class="relative flex items-center justify-between">
+<div>
+<div class="text-gray-600 text-sm mb-2 group-hover:text-pink-600 transition-colors">热门浏览</div>
+<div class="text-2xl font-bold text-gray-800 mb-1 group-hover:text-pink-700 transition-colors">256</div>
+<div class="inline-flex items-center space-x-1 bg-green-100 rounded-full px-2 py-0.5">
+<i class="ri-arrow-up-line text-green-600 text-xs"></i>
+<span class="text-green-600 text-xs">5.2%</span>
+</div>
+</div>
+<div class="w-10 h-10 flex items-center justify-center rounded-full bg-pink-500/10 group-hover:bg-pink-500/20 transition-colors">
+<i class="ri-fire-line text-pink-600 text-xl"></i>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-pink-200 to-pink-400 rounded-b-lg opacity-50 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-lg p-5 relative group transition-all duration-300 hover:scale-[1.02] hover:shadow-lg border border-purple-200/50 backdrop-blur-sm" style="opacity: 1; transform: translateY(0px); transition: 0.5s;">
+<div class="absolute inset-0 bg-purple-500/5 rounded-lg"></div>
+<div class="relative flex items-center justify-between">
+<div>
+<div class="text-gray-600 text-sm mb-2 group-hover:text-purple-600 transition-colors">本月下载</div>
+<div class="text-2xl font-bold text-gray-800 mb-1 group-hover:text-purple-700 transition-colors">1,892</div>
+<div class="inline-flex items-center space-x-1 bg-green-100 rounded-full px-2 py-0.5">
+<i class="ri-arrow-up-line text-green-600 text-xs"></i>
+<span class="text-green-600 text-xs">18.6%</span>
+</div>
+</div>
+<div class="w-10 h-10 flex items-center justify-center rounded-full bg-purple-500/10 group-hover:bg-purple-500/20 transition-colors">
+<i class="ri-download-line text-purple-600 text-xl"></i>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-purple-200 to-purple-400 rounded-b-lg opacity-50 group-hover:opacity-100 transition-opacity"></div>
+</div>
+</div>
+<!-- 本周知识排行 -->
+<div class="mb-8">
+<h2 class="relative text-xl font-bold text-gray-800 mb-6 inline-block after:content-[''] after:absolute after:-bottom-2 after:left-0 after:w-12 after:h-1 after:bg-gradient-to-r after:from-primary after:to-blue-400 after:rounded-full before:content-[''] before:absolute before:-bottom-2 before:left-0 before:w-24 before:h-1 before:bg-gradient-to-r before:from-blue-100 before:to-transparent before:rounded-full group">
+<span class="relative inline-block transform transition-transform duration-300 group-hover:scale-105">本周知识排行</span>
+<span class="absolute -left-2 -right-2 top-0 bottom-0 bg-gradient-to-r from-primary/5 to-transparent rounded-lg -skew-x-12 group-hover:skew-x-12 transition-transform duration-300"></span>
+</h2>
+<div class="grid grid-cols-3 gap-8">
+<!-- 热门排行 -->
+<div class="bg-white rounded-xl p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-200/60 backdrop-blur-sm hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] transition-all duration-300 relative before:absolute before:inset-0 before:border before:border-gray-100 before:rounded-xl before:-z-10 before:translate-x-1 before:translate-y-1">
+<div class="flex items-center mb-4">
+<span class="text-orange-500 font-bold mr-2">热门排行</span>
+<span class="text-gray-400 text-sm">TOP3</span>
+</div>
+<div class="space-y-4">
+<div class="flex items-center space-x-3 p-2 rounded-lg hover:bg-gray-50/80 transition-all duration-300 cursor-pointer group">
+<span class="text-orange-500 font-bold text-lg w-4 transition-transform group-hover:scale-110">1</span>
+<img src="https://readdy.ai/api/search-image?query=industrial%20tobacco%20packaging%20machine%20control%20system%20with%20modern%20interface%20and%20technical%20diagrams%20professional%20manual&width=60&height=40&seq=rank1&orientation=landscape" alt="ZJ23卷包机故障诊断手册" class="w-15 h-10 rounded-lg object-cover shadow-sm transition-transform group-hover:scale-105">
+<div class="flex-1">
+<div class="text-sm font-medium text-gray-800 group-hover:text-primary transition-colors">ZJ23卷包机故障诊断手册</div>
+<div class="text-xs text-gray-500">济南卷烟厂</div>
+<div class="text-xs text-gray-400 flex items-center">
+<i class="ri-eye-line mr-1"></i>
+<span>1,247 浏览</span>
+</div>
+</div>
+</div>
+<div class="flex items-center space-x-3">
+<span class="text-orange-500 font-bold text-lg w-4">2</span>
+<img src="https://static.readdy.ai/image/4538d771ce728f83893ec2ebf0393ced/ef9e8623919803aa332f6fa225c0b479.jfif" alt="GDX1变频器维护手册" class="w-15 h-10 rounded object-cover">
+<div class="flex-1">
+<div class="text-sm font-medium text-gray-800">GDX1变频器维护手册</div>
+<div class="text-xs text-gray-500">青岛卷烟厂</div>
+<div class="text-xs text-gray-400">986 浏览</div>
+</div>
+</div>
+<div class="flex items-center space-x-3">
+<span class="text-orange-500 font-bold text-lg w-4">3</span>
+<img src="https://static.readdy.ai/image/4538d771ce728f83893ec2ebf0393ced/115c84d7fe045c98f5f327ea61d0fa4f.jfif" alt="包装机传感器校准指南" class="w-15 h-10 rounded object-cover">
+<div class="flex-1">
+<div class="text-sm font-medium text-gray-800">包装机传感器校准指南</div>
+<div class="text-xs text-gray-500">青州卷烟厂</div>
+<div class="text-xs text-gray-400">875 浏览</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 新课排行 -->
+<div class="bg-white rounded-xl p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-200/60 backdrop-blur-sm hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] transition-all duration-300 relative before:absolute before:inset-0 before:border before:border-gray-100 before:rounded-xl before:-z-10 before:translate-x-1 before:translate-y-1">
+<div class="flex items-center mb-4">
+<span class="text-orange-500 font-bold mr-2">上新排行</span>
+<span class="text-gray-400 text-sm">NEW COURSES</span>
+</div>
+<div class="space-y-4">
+<div class="flex items-center space-x-3">
+<span class="text-orange-500 font-bold text-lg w-4">1</span>
+<img src="https://readdy.ai/api/search-image?query=modern%20tobacco%20machine%20quality%20control%20system%20interface%20with%20real-time%20monitoring%20display&width=60&height=40&seq=new1&orientation=landscape" alt="卷烟成型质量在线监测系统" class="w-15 h-10 rounded object-cover">
+<div class="flex-1">
+<div class="text-sm font-medium text-gray-800">卷烟成型质量在线监测系统</div>
+<div class="text-xs text-gray-500">滕州卷烟厂</div>
+<div class="text-xs text-gray-400">431 浏览</div>
+</div>
+</div>
+<div class="flex items-center space-x-3">
+<span class="text-orange-500 font-bold text-lg w-4">2</span>
+<img src="https://static.readdy.ai/image/4538d771ce728f83893ec2ebf0393ced/7b6cb25b73b43c95d454bf2c0b9aa874.jfif" alt="气动系统维护指南" class="w-15 h-10 rounded object-cover">
+<div class="flex-1">
+<div class="text-sm font-medium text-gray-800">ZJ17气动系统维护指南</div>
+<div class="text-xs text-gray-500">济南卷烟厂</div>
+<div class="text-xs text-gray-400">367 浏览</div>
+</div>
+</div>
+<div class="flex items-center space-x-3">
+<span class="text-orange-500 font-bold text-lg w-4">3</span>
+<img src="https://readdy.ai/api/search-image?query=industrial%20tobacco%20machine%20motor%20control%20system%20maintenance%20guide%20with%20technical%20specifications&width=60&height=40&seq=new3&orientation=landscape" alt="伺服电机维护手册" class="w-15 h-10 rounded object-cover">
+<div class="flex-1">
+<div class="text-sm font-medium text-gray-800">包装机伺服电机维护手册</div>
+<div class="text-xs text-gray-500">青岛卷烟厂</div>
+<div class="text-xs text-gray-400">298 浏览</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 下载排行 -->
+<div class="bg-white rounded-xl p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-200/60 backdrop-blur-sm hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] transition-all duration-300 relative before:absolute before:inset-0 before:border before:border-gray-100 before:rounded-xl before:-z-10 before:translate-x-1 before:translate-y-1">
+<div class="flex items-center mb-4">
+<span class="text-orange-500 font-bold mr-2">下载排行</span>
+<span class="text-gray-400 text-sm">TOP3</span>
+</div>
+<div class="space-y-4">
+<div class="flex items-center space-x-3">
+<span class="text-orange-500 font-bold text-lg w-4">1</span>
+<img src="https://static.readdy.ai/image/4538d771ce728f83893ec2ebf0393ced/d5cc244ece475e591f060583e4908b3b.jfif" alt="电气故障排查手册" class="w-15 h-10 rounded object-cover">
+<div class="flex-1">
+<div class="text-sm font-medium text-gray-800">GDX1电气故障排查手册</div>
+<div class="text-xs text-gray-500">济南卷烟厂</div>
+<div class="text-xs text-gray-400">892 下载</div>
+</div>
+</div>
+<div class="flex items-center space-x-3">
+<span class="text-orange-500 font-bold text-lg w-4">2</span>
+<img src="https://readdy.ai/api/search-image?query=industrial%20tobacco%20machine%20preventive%20maintenance%20schedule%20with%20checklist%20and%20procedures&width=60&height=40&seq=down2&orientation=landscape" alt="预防性维护计划" class="w-15 h-10 rounded object-cover">
+<div class="flex-1">
+<div class="text-sm font-medium text-gray-800">包装机预防性维护计划</div>
+<div class="text-xs text-gray-500">青岛卷烟厂</div>
+<div class="text-xs text-gray-400">756 下载</div>
+</div>
+</div>
+<div class="flex items-center space-x-3">
+<span class="text-orange-500 font-bold text-lg w-4">3</span>
+<img src="https://readdy.ai/api/search-image?query=industrial%20tobacco%20machine%20safety%20operation%20manual%20with%20warning%20signs%20and%20procedures&width=60&height=40&seq=down3&orientation=landscape" alt="安全操作规程" class="w-15 h-10 rounded object-cover">
+<div class="flex-1">
+<div class="text-sm font-medium text-gray-800">ZJ23设备安全操作规程</div>
+<div class="text-xs text-gray-500">青州卷烟厂</div>
+<div class="text-xs text-gray-400">645 下载</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 筛选区域 -->
+<div class="bg-white rounded-lg p-4 mb-6 shadow-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-6">
+<div class="flex items-center space-x-2">
+<span class="text-gray-600">卷烟厂：</span>
+<button class="px-3 py-1 bg-primary text-white rounded-button text-sm whitespace-nowrap !rounded-button">全部</button>
+<button class="px-3 py-1 text-gray-600 hover:text-primary text-sm whitespace-nowrap !rounded-button">济南卷烟厂</button>
+<button class="px-3 py-1 text-gray-600 hover:text-primary text-sm whitespace-nowrap !rounded-button">青岛卷烟厂</button>
+<button class="px-3 py-1 text-gray-600 hover:text-primary text-sm whitespace-nowrap !rounded-button">青州卷烟厂</button>
+<button class="px-3 py-1 text-gray-600 hover:text-primary text-sm whitespace-nowrap !rounded-button">滕州卷烟厂</button>
+</div>
+</div>
+<div class="flex items-center space-x-2">
+<div class="w-64 h-10 flex items-center bg-gray-50 rounded-lg px-3">
+<i class="ri-search-line text-gray-400 mr-2"></i>
+<input type="text" placeholder="输入关键词进行全文检索" class="flex-1 bg-transparent border-none outline-none text-sm">
+</div>
+<button class="px-4 py-2 bg-primary text-white rounded-button text-sm whitespace-nowrap !rounded-button">搜索</button>
+</div>
+</div>
+<div class="flex items-center space-x-6 mt-4">
+<div class="flex items-center space-x-2">
+<span class="text-gray-600">知识类型：</span>
+<div class="relative">
+<select class="appearance-none bg-white border border-gray-200 rounded px-3 py-1 pr-8 text-sm">
+<option>全部</option>
+<option>操作手册</option>
+<option>案例分析</option>
+<option>常见问题</option>
+</select>
+<i class="ri-arrow-down-s-line absolute right-2 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+</div>
+</div>
+<div class="flex items-center space-x-2">
+<span class="text-gray-600">设备类型：</span>
+<div class="relative">
+<select class="appearance-none bg-white border border-gray-200 rounded px-3 py-1 pr-8 text-sm">
+<option>全部</option>
+<option>机械</option>
+<option>电气</option>
+</select>
+<i class="ri-arrow-down-s-line absolute right-2 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+</div>
+</div>
+<div class="flex items-center space-x-2">
+<span class="text-gray-600">设备机型：</span>
+<div class="relative">
+<select class="appearance-none bg-white border border-gray-200 rounded px-3 py-1 pr-8 text-sm">
+<option>全部</option>
+<option>GDX1</option>
+<option>ZJ17</option>
+</select>
+<i class="ri-arrow-down-s-line absolute right-2 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+</div>
+</div>
+<div class="flex items-center space-x-2">
+<span class="text-gray-600">审核状态：</span>
+<div class="relative">
+<select class="appearance-none bg-white border border-gray-200 rounded px-3 py-1 pr-8 text-sm">
+<option>全部</option>
+<option>已审核</option>
+<option>待审核</option>
+</select>
+<i class="ri-arrow-down-s-line absolute right-2 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+</div>
+</div>
+<div class="flex items-center space-x-2 ml-auto">
+<span class="text-gray-600">排序：</span>
+<div class="relative">
+<select class="appearance-none bg-white border border-gray-200 rounded px-3 py-1 pr-8 text-sm">
+<option>按时间排序</option>
+<option>按浏览量排序</option>
+<option>按下载量排序</option>
+</select>
+<i class="ri-arrow-down-s-line absolute right-2 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+</div>
+</div>
+</div>
+</div>
+<!-- 功能导航 -->
+<div class="bg-white rounded-lg p-4 mb-6 shadow-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-8">
+<div class="flex items-center space-x-2 text-primary nav-item active">
+<div class="w-8 h-8 flex items-center justify-center bg-blue-50 rounded-lg transform transition-transform duration-300">
+<i class="ri-apps-fill text-blue-500 text-xl transform transition-transform"></i>
+</div>
+<span class="text-sm font-medium">全部</span>
+</div>
+<div class="flex items-center space-x-2 text-gray-600 hover:text-primary cursor-pointer nav-item">
+<div class="w-8 h-8 flex items-center justify-center bg-amber-50 rounded-lg transform transition-transform duration-300">
+<i class="ri-star-fill text-amber-500 text-xl transform transition-transform"></i>
+</div>
+<span class="text-sm">关注设备</span>
+</div>
+<div class="flex items-center space-x-2 text-gray-600 hover:text-primary cursor-pointer nav-item">
+<div class="w-8 h-8 flex items-center justify-center bg-indigo-50 rounded-lg transform transition-transform duration-300">
+<i class="ri-book-fill text-indigo-500 text-xl transform transition-transform"></i>
+</div>
+<span class="text-sm">维修手册</span>
+</div>
+<div class="flex items-center space-x-2 text-gray-600 hover:text-primary cursor-pointer nav-item">
+<div class="w-8 h-8 flex items-center justify-center bg-yellow-50 rounded-lg transform transition-transform duration-300">
+<i class="ri-lightbulb-fill text-yellow-500 text-xl transform transition-transform"></i>
+</div>
+<span class="text-sm">实践案例</span>
+</div>
+<div class="flex items-center space-x-2 text-gray-600 hover:text-primary cursor-pointer nav-item">
+<div class="w-8 h-8 flex items-center justify-center bg-emerald-50 rounded-lg transform transition-transform duration-300">
+<i class="ri-file-text-fill text-emerald-500 text-xl transform transition-transform"></i>
+</div>
+<span class="text-sm">方案资料</span>
+</div>
+<div class="flex items-center space-x-2 text-gray-600 hover:text-primary cursor-pointer nav-item">
+<div class="w-8 h-8 flex items-center justify-center bg-purple-50 rounded-lg transform transition-transform duration-300">
+<i class="ri-clipboard-fill text-purple-500 text-xl transform transition-transform"></i>
+</div>
+<span class="text-sm">技术规范</span>
+</div>
+<div class="flex items-center space-x-2 text-gray-600 hover:text-primary cursor-pointer nav-item">
+<div class="w-8 h-8 flex items-center justify-center bg-rose-50 rounded-lg transform transition-transform duration-300">
+<i class="ri-tools-fill text-rose-500 text-xl transform transition-transform"></i>
+</div>
+<span class="text-sm">维修经验</span>
+</div>
+<div class="flex items-center space-x-2 text-gray-600 hover:text-primary cursor-pointer nav-item">
+<div class="w-8 h-8 flex items-center justify-center bg-cyan-50 rounded-lg transform transition-transform duration-300">
+<i class="ri-folder-fill text-cyan-500 text-xl transform transition-transform"></i>
+</div>
+<span class="text-sm">管理文件</span>
+</div>
+<div class="flex items-center space-x-2 text-gray-600 hover:text-primary cursor-pointer nav-item">
+<div class="w-8 h-8 flex items-center justify-center bg-orange-50 rounded-lg transform transition-transform duration-300">
+<i class="ri-video-fill text-orange-500 text-xl transform transition-transform"></i>
+</div>
+<span class="text-sm">视频教程</span>
+</div>
+</div>
+</div>
+</div>
+<!-- 知识列表 -->
+<div class="grid grid-cols-4 gap-6 mb-8">
+<!-- 知识卡片1 -->
+<div class="bg-white rounded-lg shadow-sm overflow-hidden group hover:shadow-lg transition-all duration-300 cursor-pointer relative">
+<div class="preview-popup hidden absolute left-full top-0 ml-4 w-[360px] bg-white rounded-lg shadow-xl z-50 transition-all duration-300 transform origin-left">
+<img src="https://static.readdy.ai/image/4538d771ce728f83893ec2ebf0393ced/b31dd9459f60d5d4bd6069dcf8b9ec11.png" alt="包装机电气故障诊断手册预览" class="w-full rounded-t-lg">
+<div class="absolute -left-2 top-6 w-0 h-0 border-t-8 border-r-8 border-b-8 border-transparent border-r-white"></div>
+</div>
+<div class="relative">
+<img src="https://readdy.ai/api/search-image?query=industrial%20tobacco%20packaging%20machine%20control%20system%20with%20detailed%20wiring%20diagrams%20and%20technical%20specifications%20professional%20manual&width=300&height=180&seq=card1&orientation=landscape" alt="ZJ23卷包机电气系统维护手册" class="w-full h-36 object-cover object-top transform group-hover:scale-105 transition-all duration-500 ease-in-out">
+<div class="absolute top-2 left-2 bg-white/90 backdrop-blur-sm rounded px-2 py-1 flex items-center space-x-1">
+<i class="ri-file-word-2-fill text-blue-600"></i>
+<span class="text-xs font-medium text-gray-700">WORD</span>
+</div>
+<div class="document-preview hidden fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center">
+<div class="bg-white rounded-xl w-[480px] relative transform transition-all duration-300 scale-95 opacity-0">
+<div class="p-6">
+<h3 class="text-xl font-medium text-gray-900 mb-3">包装机电气故障诊断手册</h3>
+<div class="flex items-center text-sm text-gray-500 mb-4">
+<span>更新日期 2016年11月</span>
+<span class="mx-2">·</span>
+<span>张晓利</span>
+</div>
+<div class="text-sm text-gray-500 mb-4">
+<div class="flex items-center space-x-4 mb-2">
+<div class="flex items-center space-x-2">
+<i class="ri-time-line"></i>
+<span>总共 5 小时</span>
+</div>
+<div class="flex items-center space-x-2">
+<i class="ri-bar-chart-line"></i>
+<span>所有级别</span>
+</div>
+</div>
+<div class="flex items-center space-x-2">
+<i class="ri-book-line"></i>
+<span>手册</span>
+</div>
+</div>
+<div class="space-y-3 mb-6">
+<div class="flex items-start space-x-2">
+<i class="ri-checkbox-circle-line text-green-500 mt-1"></i>
+<span class="text-gray-600">提高你的数据分析技能——被是主意度查询和追样</span>
+</div>
+<div class="flex items-start space-x-2">
+<i class="ri-checkbox-circle-line text-green-500 mt-1"></i>
+<span class="text-gray-600">在本课程中，您将获得如何使用SPSS分析多种统计程序的熟练度</span>
+</div>
+<div class="flex items-start space-x-2">
+<i class="ri-checkbox-circle-line text-green-500 mt-1"></i>
+<span class="text-gray-600">你将学习如何解释多种不同统计测试的输出</span>
+</div>
+<div class="flex items-start space-x-2">
+<i class="ri-checkbox-circle-line text-green-500 mt-1"></i>
+<span class="text-gray-600">学习如何使用APA格式撰写统计分析结果</span>
+</div>
+</div>
+<button class="w-full bg-primary text-white py-3 rounded-lg hover:bg-primary/90 transition-colors duration-300">查看详情</button>
+</div>
+<button class="absolute top-4 right-4 text-gray-400 hover:text-gray-600" onclick="closeDocumentPreview()">
+<i class="ri-close-line text-xl"></i>
+</button>
+</div>
+</div>
+</div>
+<div class="p-4 cursor-pointer" onclick="showPreview(this)">
+<h3 class="text-sm font-medium text-gray-800 mb-3 line-clamp-2 group-hover:text-primary transition-colors">ZJ23 卷包机电气系统维护手册</h3>
+<div class="flex items-center justify-between text-xs mb-3">
+<div class="flex items-center space-x-2">
+<i class="ri-building-2-line text-gray-400"></i>
+<span class="text-gray-500">青岛卷烟厂</span>
+</div>
+<div class="flex items-center">
+<div class="w-0.5 h-4 bg-green-500 mr-2"></div>
+<span class="text-green-500">已审核</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-xs text-gray-400 mb-3">
+<div class="flex items-center">
+<i class="ri-eye-line mr-1"></i>
+<span>189</span>
+</div>
+<div class="flex items-center">
+<i class="ri-download-line mr-1"></i>
+<span>67</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-1">
+<span class="bg-orange-100 text-orange-600 px-2 py-1 rounded text-xs">变频控制</span>
+<span class="bg-blue-100 text-blue-600 px-2 py-1 rounded text-xs">电气系统</span>
+<span class="bg-green-100 text-green-600 px-2 py-1 rounded text-xs">ZJ23</span>
+</div>
+</div>
+</div>
+<!-- 知识卡片2 -->
+<div class="bg-white rounded-lg shadow-sm overflow-hidden group hover:shadow-lg transition-all duration-300 cursor-pointer relative">
+<div class="preview-popup hidden absolute left-full top-0 ml-4 w-[360px] bg-white rounded-lg shadow-xl z-50 transition-all duration-300 transform origin-left">
+<div class="p-6">
+<h3 class="text-lg font-medium text-gray-900 mb-2">包装机电气故障诊断手册</h3>
+<div class="flex items-center text-sm text-gray-500 mb-4">
+<span>更新日期 2016年11月</span>
+<span class="mx-2">·</span>
+<span>王建国</span>
+</div>
+<div class="space-y-3 mb-6">
+<div class="flex items-start space-x-2">
+<i class="ri-checkbox-circle-line text-green-500 mt-1"></i>
+<span class="text-gray-600 text-sm">详细的电气系统故障诊断流程和方法</span>
+</div>
+<div class="flex items-start space-x-2">
+<i class="ri-checkbox-circle-line text-green-500 mt-1"></i>
+<span class="text-gray-600 text-sm">常见电气故障案例分析与解决方案</span>
+</div>
+<div class="flex items-start space-x-2">
+<i class="ri-checkbox-circle-line text-green-500 mt-1"></i>
+<span class="text-gray-600 text-sm">电气系统预防性维护指导</span>
+</div>
+<div class="flex items-start space-x-2">
+<i class="ri-checkbox-circle-line text-green-500 mt-1"></i>
+<span class="text-gray-600 text-sm">关键电气部件维护保养标准</span>
+</div>
+</div>
+<button class="w-full bg-primary text-white py-2.5 px-4 rounded-lg hover:bg-primary/90 transition-colors duration-300 text-sm font-medium">查看详情</button>
+</div>
+<div class="absolute -left-2 top-6 w-0 h-0 border-t-8 border-r-8 border-b-8 border-transparent border-r-white"></div>
+</div>
+<div class="relative">
+<a href="https://readdy.ai/home/eaf59788-bb63-491a-b515-70ddd3f6f1db/738a02f0-82e3-43fd-b16c-ac024d82b2f6" data-readdy="true">
+<img src="https://static.readdy.ai/image/4538d771ce728f83893ec2ebf0393ced/53c85b6c89e8b0343f87036740286030.jfif" alt="包装机电气故障诊断手册" class="w-full h-36 object-cover object-top transform group-hover:scale-105 transition-transform duration-500">
+</a>
+<div class="absolute top-2 left-2 bg-white/90 backdrop-blur-sm rounded px-2 py-1 flex items-center space-x-1">
+<i class="ri-file-pdf-fill text-red-600"></i>
+<span class="text-xs font-medium text-gray-700">PDF</span>
+</div>
+</div>
+<div class="p-4">
+<h3 class="text-sm font-medium text-gray-800 mb-2 line-clamp-2">GDX1 变频器参数优化指南</h3>
+<div class="flex items-center justify-between text-xs mb-3">
+<span class="text-gray-500">青岛卷烟厂</span>
+<div class="flex items-center">
+<div class="w-0.5 h-4 bg-green-500 mr-2"></div>
+<span class="text-green-500">已审核</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-xs text-gray-400 mb-3">
+<div class="flex items-center">
+<i class="ri-eye-line mr-1"></i>
+<span>156</span>
+</div>
+<div class="flex items-center">
+<i class="ri-download-line mr-1"></i>
+<span>45</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-1">
+<span class="bg-orange-100 text-orange-600 px-2 py-1 rounded text-xs">变频控制</span>
+<span class="bg-blue-100 text-blue-600 px-2 py-1 rounded text-xs">参数配置</span>
+<span class="bg-green-100 text-green-600 px-2 py-1 rounded text-xs">GDX1</span>
+</div>
+</div>
+</div>
+<!-- 知识卡片3 -->
+<div class="bg-white rounded-lg shadow-sm overflow-hidden">
+<div class="relative">
+<img src="https://static.readdy.ai/image/4538d771ce728f83893ec2ebf0393ced/ef9e8623919803aa332f6fa225c0b479.jfif" alt="包装机电气故障诊断手册" class="w-full h-36 object-cover object-top">
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center group-hover:bg-black/50 transition-colors">
+<i class="ri-play-circle-line text-white text-4xl"></i>
+</div>
+</div>
+<div class="p-4">
+<h3 class="text-sm font-medium text-gray-800 mb-2 line-clamp-2">ZJ17 气动系统维护保养手册</h3>
+<div class="flex items-center justify-between text-xs mb-3">
+<span class="text-gray-500">济南卷烟厂</span>
+<div class="flex items-center">
+<div class="w-0.5 h-4 bg-red-500 mr-2"></div>
+<span class="text-red-500">未审核</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-xs text-gray-400 mb-3">
+<div class="flex items-center">
+<i class="ri-eye-line mr-1"></i>
+<span>134</span>
+</div>
+<div class="flex items-center">
+<i class="ri-download-line mr-1"></i>
+<span>42</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-1">
+<span class="bg-orange-100 text-orange-600 px-2 py-1 rounded text-xs">气动系统</span>
+<span class="bg-blue-100 text-blue-600 px-2 py-1 rounded text-xs">维护保养</span>
+<span class="bg-green-100 text-green-600 px-2 py-1 rounded text-xs">ZJ17</span>
+</div>
+</div>
+</div>
+<!-- 知识卡片4 -->
+<div class="bg-white rounded-lg shadow-sm overflow-hidden">
+<div class="relative">
+<img src="https://static.readdy.ai/image/4538d771ce728f83893ec2ebf0393ced/4bf123739830ee606b33f25ff8f28d41.jfif" alt="包装机电气故障诊断手册" class="w-full h-36 object-cover object-top">
+<div class="absolute top-2 left-2 bg-white/90 backdrop-blur-sm rounded px-2 py-1 flex items-center space-x-1">
+<i class="ri-file-word-2-fill text-blue-600"></i>
+<span class="text-xs font-medium text-gray-700">WORD</span>
+</div>
+</div>
+<div class="p-4">
+<h3 class="text-sm font-medium text-gray-800 mb-2 line-clamp-2">包装机传感器校准与维护指南</h3>
+<div class="flex items-center justify-between text-xs mb-3">
+<div class="text-gray-500">济南卷烟厂</div>
+<div class="flex items-center">
+<div class="w-0.5 h-4 bg-green-500 mr-2"></div>
+<span class="text-green-500">已审核</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-xs text-gray-400 mb-3">
+<div class="flex items-center">
+<i class="ri-eye-line mr-1"></i>
+<span>167</span>
+</div>
+<div class="flex items-center">
+<i class="ri-download-line mr-1"></i>
+<span>53</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-1">
+<span class="bg-orange-100 text-orange-600 px-2 py-1 rounded text-xs">传感器</span>
+<span class="bg-blue-100 text-blue-600 px-2 py-1 rounded text-xs">校准维护</span>
+<span class="bg-green-100 text-green-600 px-2 py-1 rounded text-xs">通用</span>
+</div>
+</div>
+</div>
+<!-- 知识卡片5 -->
+<div class="bg-white rounded-lg shadow-sm overflow-hidden">
+<div class="relative">
+<img src="https://static.readdy.ai/image/4538d771ce728f83893ec2ebf0393ced/540e643d270da49baf61dc069314754c.jfif" alt="包装机电气故障诊断手册" class="w-full h-36 object-cover object-top">
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center group-hover:bg-black/50 transition-colors">
+<i class="ri-play-circle-line text-white text-4xl"></i>
+</div>
+</div>
+<div class="p-4">
+<h3 class="text-sm font-medium text-gray-800 mb-2 line-clamp-2">GDX1 变频器参数优化指南</h3>
+<div class="flex items-center justify-between text-xs mb-3">
+<span class="text-gray-500">青岛卷烟厂</span>
+<div class="flex items-center">
+<div class="w-0.5 h-4 bg-green-500 mr-2"></div>
+<span class="text-green-500">已审核</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-xs text-gray-400 mb-3">
+<div class="flex items-center">
+<i class="ri-eye-line mr-1"></i>
+<span>156</span>
+</div>
+<div class="flex items-center">
+<i class="ri-download-line mr-1"></i>
+<span>45</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-1">
+<span class="bg-orange-100 text-orange-600 px-2 py-1 rounded text-xs">变频控制</span>
+<span class="bg-blue-100 text-blue-600 px-2 py-1 rounded text-xs">参数配置</span>
+<span class="bg-green-100 text-green-600 px-2 py-1 rounded text-xs">GDX1</span>
+</div>
+</div>
+</div>
+<!-- 知识卡片6 -->
+<div class="bg-white rounded-lg shadow-sm overflow-hidden">
+<div class="relative">
+<img src="https://static.readdy.ai/image/4538d771ce728f83893ec2ebf0393ced/9ba33c7914485a02c0c9390fbd38d76e.jfif" alt="包装机电气故障诊断手册" class="w-full h-36 object-cover object-top">
+<div class="absolute top-2 left-2 bg-white/90 backdrop-blur-sm rounded px-2 py-1 flex items-center space-x-1">
+<i class="ri-file-pdf-fill text-red-600"></i>
+<span class="text-xs font-medium text-gray-700">PDF</span>
+</div>
+</div>
+<div class="p-4">
+<h3 class="text-sm font-medium text-gray-800 mb-2 line-clamp-2">GDX1 变频器参数优化指南</h3>
+<div class="flex items-center justify-between text-xs mb-3">
+<span class="text-gray-500">青岛卷烟厂</span>
+<div class="flex items-center">
+<div class="w-0.5 h-4 bg-green-500 mr-2"></div>
+<span class="text-green-500">已审核</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-xs text-gray-400 mb-3">
+<div class="flex items-center">
+<i class="ri-eye-line mr-1"></i>
+<span>156</span>
+</div>
+<div class="flex items-center">
+<i class="ri-download-line mr-1"></i>
+<span>45</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-1">
+<span class="bg-orange-100 text-orange-600 px-2 py-1 rounded text-xs">变频控制</span>
+<span class="bg-blue-100 text-blue-600 px-2 py-1 rounded text-xs">参数配置</span>
+<span class="bg-green-100 text-green-600 px-2 py-1 rounded text-xs">GDX1</span>
+</div>
+</div>
+</div>
+<!-- 知识卡片7 -->
+<div class="bg-white rounded-lg shadow-sm overflow-hidden">
+<div class="relative">
+<img src="https://static.readdy.ai/image/4538d771ce728f83893ec2ebf0393ced/e3c4fcc4f4d65d65b6fe623758202075.jfif" alt="包装机电气故障诊断手册" class="w-full h-36 object-cover object-top">
+<div class="absolute top-2 left-2 bg-white/90 backdrop-blur-sm rounded px-2 py-1 flex items-center space-x-1">
+<i class="ri-file-pdf-fill text-red-600"></i>
+<span class="text-xs font-medium text-gray-700">PDF</span>
+</div>
+</div>
+<div class="p-4">
+<h3 class="text-sm font-medium text-gray-800 mb-2 line-clamp-2">GDX1 变频器参数优化指南</h3>
+<div class="flex items-center justify-between text-xs mb-3">
+<span class="text-gray-500">青岛卷烟厂</span>
+<div class="flex items-center">
+<div class="w-0.5 h-4 bg-green-500 mr-2"></div>
+<span class="text-green-500">已审核</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-xs text-gray-400 mb-3">
+<div class="flex items-center">
+<i class="ri-eye-line mr-1"></i>
+<span>156</span>
+</div>
+<div class="flex items-center">
+<i class="ri-download-line mr-1"></i>
+<span>45</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-1">
+<span class="bg-orange-100 text-orange-600 px-2 py-1 rounded text-xs">变频控制</span>
+<span class="bg-blue-100 text-blue-600 px-2 py-1 rounded text-xs">参数配置</span>
+<span class="bg-green-100 text-green-600 px-2 py-1 rounded text-xs">GDX1</span>
+</div>
+</div>
+</div>
+<!-- 知识卡片8 -->
+<div class="bg-white rounded-lg shadow-sm overflow-hidden">
+<div class="relative">
+<img src="https://static.readdy.ai/image/4538d771ce728f83893ec2ebf0393ced/3847cbf4fb9f2d0eccc8785b30c028e8.jfif" alt="包装机电气故障诊断手册" class="w-full h-36 object-cover object-top">
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center group-hover:bg-black/50 transition-colors">
+<i class="ri-play-circle-line text-white text-4xl"></i>
+</div>
+</div>
+<div class="p-4">
+<h3 class="text-sm font-medium text-gray-800 mb-2 line-clamp-2">ZJ17 气动系统维护保养手册</h3>
+<div class="flex items-center justify-between text-xs mb-3">
+<span class="text-gray-500">济南卷烟厂</span>
+<div class="flex items-center">
+<div class="w-0.5 h-4 bg-red-500 mr-2"></div>
+<span class="text-red-500">未审核</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-xs text-gray-400 mb-3">
+<div class="flex items-center">
+<i class="ri-eye-line mr-1"></i>
+<span>134</span>
+</div>
+<div class="flex items-center">
+<i class="ri-download-line mr-1"></i>
+<span>42</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-1">
+<span class="bg-orange-100 text-orange-600 px-2 py-1 rounded text-xs">气动系统</span>
+<span class="bg-blue-100 text-blue-600 px-2 py-1 rounded text-xs">维护保养</span>
+<span class="bg-green-100 text-green-600 px-2 py-1 rounded text-xs">ZJ17</span>
+</div>
+</div>
+</div>
+</div>
+<!-- 分页 -->
+<div class="flex items-center justify-center space-x-2">
+<button class="w-8 h-8 flex items-center justify-center text-gray-400 hover:text-gray-600">
+<i class="ri-arrow-left-s-line"></i>
+</button>
+<button class="w-8 h-8 flex items-center justify-center bg-primary text-white rounded">1</button>
+<button class="w-8 h-8 flex items-center justify-center text-gray-600 hover:bg-gray-100 rounded">2</button>
+<button class="w-8 h-8 flex items-center justify-center text-gray-600 hover:bg-gray-100 rounded">3</button>
+<span class="text-gray-400">...</span>
+<button class="w-8 h-8 flex items-center justify-center text-gray-600 hover:bg-gray-100 rounded">10</button>
+<button class="w-8 h-8 flex items-center justify-center text-gray-400 hover:text-gray-600">
+<i class="ri-arrow-right-s-line"></i>
+</button>
+</div>
+</div>
+<script id="preview-popup">
+document.addEventListener('DOMContentLoaded', function() {
+let currentPopup = null;
+function showPreview(element) {
+const card = element.closest('.grid > div');
+const popup = card.querySelector('.preview-popup');
+if (currentPopup) {
+currentPopup.classList.add('hidden');
+}
+if (popup) {
+popup.classList.remove('hidden');
+currentPopup = popup;
+}
+}
+document.addEventListener('click', function(event) {
+if (!event.target.closest('.preview-popup') && !event.target.closest('.p-4')) {
+if (currentPopup) {
+currentPopup.classList.add('hidden');
+currentPopup = null;
+}
+}
+});
+window.showPreview = showPreview;
+});
+</script>
+<script id="factory-filter">
+document.addEventListener('DOMContentLoaded', function() {
+const factoryButtons = document.querySelectorAll('[class*="卷烟厂"]').length > 0 ?
+document.querySelectorAll('button') : [];
+factoryButtons.forEach(button => {
+if (button.textContent.includes('卷烟厂') || button.textContent === '全部') {
+button.addEventListener('click', function() {
+factoryButtons.forEach(btn => {
+if (btn.textContent.includes('卷烟厂') || btn.textContent === '全部') {
+btn.classList.remove('bg-primary', 'text-white', 'scale-105');
+btn.classList.add('text-gray-600');
+}
+});
+this.classList.remove('text-gray-600');
+this.classList.add('bg-primary', 'text-white', 'scale-105');
+this.style.transition = 'all 0.3s ease';
+});
+button.addEventListener('mouseover', function() {
+if (!this.classList.contains('bg-primary')) {
+this.classList.add('bg-gray-50');
+}
+});
+button.addEventListener('mouseout', function() {
+if (!this.classList.contains('bg-primary')) {
+this.classList.remove('bg-gray-50');
+}
+});
+}
+});
+const cards = document.querySelectorAll('.grid > div');
+cards.forEach(card => {
+card.addEventListener('mouseover', function() {
+this.querySelector('img').style.transform = 'scale(1.05)';
+this.querySelector('h3').style.color = '#3b82f6';
+});
+card.addEventListener('mouseout', function() {
+this.querySelector('img').style.transform = 'scale(1)';
+this.querySelector('h3').style.color = '#1f2937';
+});
+});
+});
+</script>
+<script id="navigation-tabs">
+document.addEventListener('DOMContentLoaded', function() {
+const navItems = document.querySelectorAll('.nav-item');
+let lastClickedItem = null;
+
+navItems.forEach(item => {
+item.addEventListener('click', function() {
+if (lastClickedItem === this) {
+return;
+}
+
+navItems.forEach(nav => {
+nav.classList.remove('text-primary');
+nav.classList.add('text-gray-600');
+const iconContainer = nav.querySelector('div[class*="flex items-center justify-center"]');
+if (iconContainer) {
+iconContainer.style.transform = '';
+}
+});
+
+this.classList.remove('text-gray-600');
+this.classList.add('text-primary');
+
+const iconContainer = this.querySelector('div[class*="flex items-center justify-center"]');
+if (iconContainer) {
+const randomRotation = Math.floor(Math.random() * 2) === 0 ? '15deg' : '-15deg';
+iconContainer.style.transform = `rotate(${randomRotation})`;
+}
+
+lastClickedItem = this;
+
+setTimeout(() => {
+if (iconContainer) {
+iconContainer.style.transform = '';
+}
+}, 300);
+});
+
+item.addEventListener('mouseover', function() {
+const iconContainer = this.querySelector('div[class*="flex items-center justify-center"]');
+if (iconContainer && this !== lastClickedItem) {
+iconContainer.style.transform = 'scale(1.1)';
+}
+});
+
+item.addEventListener('mouseout', function() {
+const iconContainer = this.querySelector('div[class*="flex items-center justify-center"]');
+if (iconContainer && this !== lastClickedItem) {
+iconContainer.style.transform = '';
+}
+});
+});
+});
+</script>
+<script id="pagination">
+document.addEventListener('DOMContentLoaded', function() {
+const pageButtons = document.querySelectorAll('button[class*="w-8 h-8"]');
+pageButtons.forEach(button => {
+if (/^\d+$/.test(button.textContent.trim())) {
+button.addEventListener('click', function() {
+pageButtons.forEach(btn => {
+if (/^\d+$/.test(btn.textContent.trim())) {
+btn.classList.remove('bg-primary', 'text-white');
+btn.classList.add('text-gray-600', 'hover:bg-gray-100');
+}
+});
+this.classList.remove('text-gray-600', 'hover:bg-gray-100');
+this.classList.add('bg-primary', 'text-white');
+});
+}
+});
+});
+</script>
+</body>
+</html>
